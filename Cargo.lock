@@ -562,7 +562,7 @@ checksum = "4a5f13b858c8d314ee3e8f639011f7ccefe71f97f96e50151fb991f267928e2c"
 [[package]]
 name = "k256"
 version = "0.13.4"
-source = "git+https://github.com/matias-gonz/elliptic-curves?branch=chore%2Fupgrade-sha2-dep#f0d3b288ea3b8f8316f24ce9a39919c170782398"
+source = "git+https://github.com/Moonsong-Labs/elliptic-curves?branch=chore%2Fupgrade-sha2-dep#fa00aa2d2d71c14322464b4898124cc3904fdeff"
 dependencies = [
  "cfg-if",
  "ecdsa",
@@ -708,7 +708,7 @@ checksum = "42f5e15c9953c5e4ccceeb2e7382a716482c34515315f7b03532b8b4e8393d2d"
 [[package]]
 name = "p256"
 version = "0.13.2"
-source = "git+https://github.com/matias-gonz/elliptic-curves?branch=chore%2Fupgrade-sha2-dep#f0d3b288ea3b8f8316f24ce9a39919c170782398"
+source = "git+https://github.com/Moonsong-Labs/elliptic-curves?branch=chore%2Fupgrade-sha2-dep#fa00aa2d2d71c14322464b4898124cc3904fdeff"
 dependencies = [
  "ecdsa",
  "elliptic-curve",
@@ -785,7 +785,7 @@ dependencies = [
 [[package]]
 name = "primeorder"
 version = "0.13.6"
-source = "git+https://github.com/matias-gonz/elliptic-curves?branch=chore%2Fupgrade-sha2-dep#f0d3b288ea3b8f8316f24ce9a39919c170782398"
+source = "git+https://github.com/Moonsong-Labs/elliptic-curves?branch=chore%2Fupgrade-sha2-dep#fa00aa2d2d71c14322464b4898124cc3904fdeff"
 dependencies = [
  "elliptic-curve",
 ]
@@ -1579,7 +1579,7 @@ checksum = "ced3678a2879b30306d323f4542626697a464a97c0a07c9aebf7ebca65cd4dde"
 [[package]]
 name = "zk_evm"
 version = "0.152.3"
-source = "git+https://github.com/matias-gonz/zksync-protocol?branch=chore%2Fupgrade-sha-deps-152#2a6aedbf48a0b137bb82a682fdbca22bce5df7ab"
+source = "git+https://github.com/Moonsong-Labs/zksync-protocol?branch=chore%2Fupgrade-sha-deps-152#0a0f9f7788f5b5f151077dc9cc8687f3747fa7e4"
 dependencies = [
  "anyhow",
  "lazy_static",
@@ -1593,7 +1593,7 @@ dependencies = [
 [[package]]
 name = "zk_evm_abstractions"
 version = "0.152.3"
-source = "git+https://github.com/matias-gonz/zksync-protocol?branch=chore%2Fupgrade-sha-deps-152#2a6aedbf48a0b137bb82a682fdbca22bce5df7ab"
+source = "git+https://github.com/Moonsong-Labs/zksync-protocol?branch=chore%2Fupgrade-sha-deps-152#0a0f9f7788f5b5f151077dc9cc8687f3747fa7e4"
 dependencies = [
  "anyhow",
  "num_enum",
@@ -1605,7 +1605,7 @@ dependencies = [
 [[package]]
 name = "zkevm_opcode_defs"
 version = "0.152.3"
-source = "git+https://github.com/matias-gonz/zksync-protocol?branch=chore%2Fupgrade-sha-deps-152#2a6aedbf48a0b137bb82a682fdbca22bce5df7ab"
+source = "git+https://github.com/Moonsong-Labs/zksync-protocol?branch=chore%2Fupgrade-sha-deps-152#0a0f9f7788f5b5f151077dc9cc8687f3747fa7e4"
 dependencies = [
  "bitflags",
  "blake2",
